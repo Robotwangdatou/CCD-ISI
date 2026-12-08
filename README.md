@@ -1,4 +1,4 @@
-# CCD-ISI: Causal-Chain-Inspired Differentiable Information-Regularized Model for Interpretable Credit Decision Support
+# Causal-Chain-Inspired Model for Interpretable Credit Decision-Support: Stage-by-Stage Decision Records and the Structural Audit Pipeline (SAP)
 
 Reference implementation of **CCD-ISI**, an intrinsically structured neural architecture for tabular credit-risk assessment, together with the nine public credit datasets it expects.
 
